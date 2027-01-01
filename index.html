@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p>Plan your day, one task at a time.</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Add new task form -->
+    <section class="add-task">
+      <h2>Add a New Task</h2>
+      <form class="task-form">
+        <div class="field">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" placeholder="e.g. Complete HTML assignment">
+        </div>
+
+        <div class="field">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date">
+        </div>
+
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit" class="add-btn">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Filter buttons -->
+    <section class="filters">
+      <button type="button" class="filter-btn active">All</button>
+      <button type="button" class="filter-btn">Active</button>
+      <button type="button" class="filter-btn">Completed</button>
+    </section>
+
+    <!-- Task list -->
+    <section class="task-list-section">
+      <h2>My Tasks</h2>
+      <ul class="task-list">
+
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-name">Complete DigiSkills hands-on exercise</span>
+          <span class="badge high">High</span>
+          <span class="task-date">02 Jan 2027</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item completed">
+          <input type="checkbox" class="task-check" checked>
+          <span class="task-name">Watch HTML semantic tags lecture</span>
+          <span class="badge medium">Medium</span>
+          <span class="task-date">30 Dec 2026</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-name">Practice CSS Flexbox layout</span>
+          <span class="badge medium">Medium</span>
+          <span class="task-date">01 Jan 2027</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-name">Push project to GitHub</span>
+          <span class="badge high">High</span>
+          <span class="task-date">02 Jan 2027</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item completed">
+          <input type="checkbox" class="task-check" checked>
+          <span class="task-name">Read Git basics notes</span>
+          <span class="badge low">Low</span>
+          <span class="task-date">29 Dec 2026</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-name">Revise JavaScript variables</span>
+          <span class="badge low">Low</span>
+          <span class="task-date">03 Jan 2027</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <p>My Daily Tasks &copy; 2026 — Built by Muhammad Tayyeb</p>
+  </footer>
+
+</body>
+</html>
